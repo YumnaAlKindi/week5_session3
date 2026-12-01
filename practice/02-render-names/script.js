@@ -9,4 +9,11 @@
 
 const students = ["Aisha", "Omar", "Sara", "Ali"];
 
-// your code
+const list = document.querySelector("#list");
+
+students.forEach((student)=>{
+    const item = document.createElement("li");
+    item.textContent = student
+    list.append(item);
+})
+

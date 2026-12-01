@@ -14,4 +14,40 @@ const projects = [
   { title: "Weather", tags: ["JavaScript"], url: "https://example.com/weather" },
 ];
 
-// your code
+const list = document.querySelector("#grid");
+
+//div
+projects.forEach((project)=>{
+    const div = document.createElement("div");
+    div.classList.add("card");
+
+    const title = document.createElement("h3");
+    title.textContent = project.title;
+
+    div.append(title)
+
+    //span
+    project.tags.forEach((t)=>{
+        const span = document.createElement("span");
+        span.classList.add("tag");
+        span.textContent = t;
+
+        div.append(span);
+    });
+
+    //link
+      const link = document.createElement("a");
+      link.href = project.url
+      link.textContent = "Open"
+
+      div.append(link);
+
+
+    list.append(div)
+
+});
+
+
+
+
+

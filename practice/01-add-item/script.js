@@ -7,4 +7,8 @@
 // Expected result:
 // The list shows Apple, Banana, Mango.
 
-// your code
+const list = document.querySelector("#list");
+const item = document.createElement("li");
+item.textContent = "Mango";
+list.append(item);
+
